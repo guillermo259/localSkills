@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditoría web"
+  short_description: "Revisa alertas, rendimiento y código sin uso o duplicado"
+  default_prompt: "Usa $auditoria-web para revisar este proyecto, priorizar las alertas de seguridad conocidas y proponer cómo optimizarlo y retirar código o paquetes sin uso."

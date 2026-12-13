@@ -1,0 +1,6 @@
+# PHP y Composer
+
+- Identifica puntos de entrada web y CLI, scripts cron, workers, includes, require, plantillas y extensiones PHP. Si no hay Composer, recurre a cabeceras, inventario de despliegue y avisos del mantenedor. No asumas una versión instalada a partir de un requisito de plataforma.
+- Examina [autoload y autoload-dev](https://getcomposer.org/doc/04-schema.md#autoload), PSR-4 y PSR-0, classmap, files, bin, scripts, extra, plugins, replace y provide. Un paquete puede registrar funciones globales, adaptadores o comandos sin que aparezca su nombre en un use. Comprueba contenedores, atributos, reflexión, invocaciones por nombre y clases externas antes de marcar un símbolo como muerto.
+- Para PHP sin analizador, recorre referencias desde cada entrada y documenta las que no puedas resolver. Conserva contratos públicos y métodos mágicos. Separa paquetes del sistema, extensiones y requisitos virtuales de bibliotecas eliminables.
+- Ante procesamiento repetido mide duración y memoria máxima con la misma entrada. Evalúa lotes o iteradores cuando se materializan grandes colecciones. Comprueba orden, manejo de errores, salida y consumo de recursos. Si hay cambios, valida sintaxis y pruebas aisladas compatibles con la versión objetivo.

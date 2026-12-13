@@ -1,0 +1,6 @@
+# Laravel
+
+- Contrasta laravel/framework y paquetes de producción y desarrollo con composer.lock. Revisa también el frontend Vite y sus entradas Blade. Identifica la versión antes de asumir la ubicación de los proveedores o del planificador.
+- Inspecciona rutas, comandos, providers, [descubrimiento de paquetes](https://laravel.com/docs/12.x/packages), aliases, inyección de dependencias, eventos, observadores, policies, tareas programadas, colas, notificaciones, componentes Blade y Livewire. Ten en cuenta clases referidas por cadenas o por la convención del modelo. Una tarea puede seguir serializada en una cola. Preserva migraciones históricas.
+- Revisa consultas emitidas en bucles, vistas y serializadores. Si el recuento crece con cada fila, evalúa la [carga anticipada de relaciones](https://laravel.com/docs/12.x/eloquent-relationships#eager-loading) o agregados. Comprueba más de un tamaño de conjunto y compara consultas, memoria, tiempo y contenido.
+- Para validar usa pruebas aisladas con entorno y base de pruebas verificados. Evita iniciar Artisan solo para inventariar un repositorio desconocido, pues arranca la aplicación. Revisa rutas, trabajadores y compilación Vite afectados por una retirada.
