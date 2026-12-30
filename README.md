@@ -71,7 +71,7 @@ El proyecto nace de la necesidad de no tener que recordar ni repetir los mismos 
    ```sh
    git clone https://github.com/guillermo259/localSkills.git
    ```
-2. Copia la carpeta `skills/` (o el repositorio completo) dentro de tu proyecto de trabajo.
+2. Copia la skill que necesites (o el repositorio completo) dentro de tu proyecto de trabajo. Si tiene carpeta propia, cópiala entera.
 3. Cuando necesites usar una skill, referencia el archivo directamente en tu conversación con el agente.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -97,20 +97,30 @@ El agente leerá las instrucciones de la skill y las aplicará sobre tu proyecto
 ### 🐙 GITHUB
 | Skill | Descripción |
 |-------|-------------|
-| `commit-format.md` | Genera commits con un formato consistente y descriptivo |
-| `readme-generator.md` | Genera un README profesional para proyectos de GitHub |
-| `release-version.md` | Gestiona el proceso completo de lanzamiento de una nueva versión |
-| `security-precommit.md` | Revisa el código antes de un commit en busca de vulnerabilidades de seguridad |
+| [`GITHUB/commit-format.md`](GITHUB/commit-format.md) | Genera commits con un formato consistente y descriptivo |
+| [`GITHUB/readme-generator.md`](GITHUB/readme-generator.md) | Genera un README profesional para proyectos de GitHub |
+| [`GITHUB/release-version.md`](GITHUB/release-version.md) | Proceso de lanzamiento de una nueva versión, escrito para la app Taskiando |
+| [`GITHUB/security-precommit.md`](GITHUB/security-precommit.md) | Genera un script de pre-commit que busca problemas de seguridad |
 
-### 🔍 SEO
+### 🔍 Auditorías
 | Skill | Descripción |
 |-------|-------------|
-| `seo-auditor.md` | Audita una página o landing para identificar errores y oportunidades de SEO |
+| [`SEO/seo-auditor.md`](SEO/seo-auditor.md) | Audita el SEO on-page de una landing |
+| [`auditoria-web/SKILL.md`](auditoria-web/SKILL.md) | Revisa seguridad de dependencias, código sin uso y rendimiento en proyectos web |
+| [`auditor-frontend/SKILL.md`](auditor-frontend/SKILL.md) | Audita un front-end según las Human Interface Guidelines de Apple |
+| [`design-system-auditor/skill.md`](design-system-auditor/skill.md) | Detecta valores fijos y desviaciones de los design tokens |
 
-### 🛠️ Skill Generator
+### 🎨 Diseño y arquitectura
 | Skill | Descripción |
 |-------|-------------|
-| `skill-generator/SKILL.md` | Genera nuevas skills reutilizables sintetizando el conocimiento de la conversación activa |
+| [`atomic-design-ui/skill.md`](atomic-design-ui/skill.md) | Reorganiza una interfaz con Atomic Design |
+| [`brand-ui-system/skill.md`](brand-ui-system/skill.md) | Sistema de componentes y tokens para React, Astro y Next.js |
+| [`software-architect/skill.md`](software-architect/skill.md) | Analiza un proyecto antes de recomendar una arquitectura |
+
+### 🛠 Skill Generator
+| Skill | Descripción |
+|-------|-------------|
+| [`skill-generator/SKILL.md`](skill-generator/SKILL.md) | Genera nuevas skills reutilizables sintetizando el conocimiento de la conversación activa |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -147,9 +157,7 @@ Las contribuciones son bienvenidas. Si quieres agregar o mejorar una skill:
 
 ## License
 
-Distribuido bajo la licencia **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
-
-Puedes usar, modificar y redistribuir estas skills libremente, siempre y cuando hagas mención de que te basaste en el trabajo original de este repositorio.
+Distribuido bajo la licencia **MIT**. Puedes usar, modificar y redistribuir estas skills conservando el aviso de copyright.
 
 Ver [LICENSE](LICENSE) para más información.
 
@@ -166,7 +174,6 @@ Project Link: [https://github.com/guillermo259/localSkills](https://github.com/g
 ## Acknowledgments
 
 * [Choose an Open Source License](https://choosealicense.com)
-* [Creative Commons Licenses](https://creativecommons.org/licenses/)
 * [Img Shields](https://shields.io)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -180,8 +187,8 @@ Project Link: [https://github.com/guillermo259/localSkills](https://github.com/g
 [stars-url]: https://github.com/guillermo259/localSkills/stargazers
 [issues-shield]: https://img.shields.io/github/issues/guillermo259/localSkills.svg?style=for-the-badge
 [issues-url]: https://github.com/guillermo259/localSkills/issues
-[license-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg?style=for-the-badge
-[license-url]: https://creativecommons.org/licenses/by/4.0/
+[license-shield]: https://img.shields.io/badge/License-MIT-lightgrey.svg?style=for-the-badge
+[license-url]: https://github.com/guillermo259/localSkills/blob/main/LICENSE
 [markdown-shield]: https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white
 [markdown-url]: https://www.markdownguide.org
 
