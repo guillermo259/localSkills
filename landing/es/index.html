@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>localSkills: skills paso a paso para agentes de IA</title>
+<meta name="description" content="12 skills libres en Markdown que le dicen a un agente de IA cómo hacer una tarea paso a paso: commits, SEO, seguridad, diseño y más.">
+<link rel="canonical" href="https://lab.ggermo.dev/localskills/es/">
+<link rel="alternate" hreflang="en" href="https://lab.ggermo.dev/localskills/">
+<link rel="alternate" hreflang="es" href="https://lab.ggermo.dev/localskills/es/">
+<link rel="alternate" hreflang="x-default" href="https://lab.ggermo.dev/localskills/">
+<meta name="theme-color" content="#2450c8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lab.ggermo.dev/localskills/es/">
+<meta property="og:title" content="localSkills: skills paso a paso para agentes de IA">
+<meta property="og:description" content="12 skills libres en Markdown que le dicen a un agente de IA cómo hacer una tarea paso a paso: commits, SEO, seguridad, diseño y más.">
+<meta property="og:image" content="https://lab.ggermo.dev/localskills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="preload" href="../assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script src="../app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"localSkills","description":"12 skills libres en Markdown que le dicen a un agente de IA cómo hacer una tarea paso a paso: commits, SEO, seguridad, diseño y más.","url":"https://lab.ggermo.dev/localskills/es/","inLanguage":"es","codeRepository":"https://github.com/guillermo259/localSkills","programmingLanguage":"Markdown","license":"https://opensource.org/license/mit","author":{"@type":"Person","name":"Guillermo Hernández","url":"https://ggermo.dev/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header><div class="wrap">
+  <a class="brand" href="./">localSkills</a>
+  <a class="opt" href="#skills">Skills</a>
+  <a href="../" hreflang="en" lang="en">English</a>
+  <a href="https://github.com/guillermo259/localSkills">GitHub</a>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="blue"><div class="wrap hero">
+  <h1>Que tu agente no tenga que adivinar los pasos.</h1>
+  <p class="lead">localSkills es un conjunto de instrucciones en Markdown que Guillermo usa a diario. Pásale una a tu agente de IA y seguirá el proceso completo.</p>
+  <div class="demo" role="group" aria-label="Demostración">
+    <div class="picker" role="group" aria-label="Elige una skill">
+      <button type="button" data-skill="commit" aria-pressed="true" disabled>commit-format.md</button>
+      <button type="button" data-skill="seo" aria-pressed="false" disabled>seo-auditor.md</button>
+      <button type="button" data-skill="security" aria-pressed="false" disabled>security-precommit.md</button>
+      <button type="button" data-skill="web" aria-pressed="false" disabled>auditoria-web</button>
+    </div>
+    <div>
+      <div class="sheet" id="commit">
+        <h2>GITHUB/commit-format.md</h2><p>Da la misma forma a todos los mensajes de commit.</p>
+        <div class="prompt"><code>Revisa GITHUB/commit-format.md y genera el commit para los cambios actuales.</code><button type="button" class="btn run" data-run="Recorrer los pasos" data-again="Volver a empezar" disabled>Recorrer los pasos</button></div>
+        <ol class="steps"><li style="--i:0"><span class="box" aria-hidden="true"></span>Lee los archivos modificados</li><li style="--i:1"><span class="box" aria-hidden="true"></span>Elige el tipo y el alcance</li><li style="--i:2"><span class="box" aria-hidden="true"></span>Escribe una descripción corta en español, de 50 caracteres como máximo</li><li style="--i:3"><span class="box" aria-hidden="true"></span>Sugiere commits separados si los cambios no tienen relación</li></ol>
+        <a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/commit-format.md">Leer la skill completa</a>
+      </div>
+      <div class="sheet" id="seo" hidden>
+        <h2>SEO/seo-auditor.md</h2><p>Audita el SEO on-page de una landing.</p>
+        <div class="prompt"><code>Revisa SEO/seo-auditor.md y analiza mi landing actual.</code><button type="button" class="btn run" data-run="Recorrer los pasos" data-again="Volver a empezar" disabled>Recorrer los pasos</button></div>
+        <ol class="steps"><li style="--i:0"><span class="box" aria-hidden="true"></span>Clasifica las palabras clave</li><li style="--i:1"><span class="box" aria-hidden="true"></span>Comprueba la intención de búsqueda</li><li style="--i:2"><span class="box" aria-hidden="true"></span>Señala fortalezas y debilidades</li><li style="--i:3"><span class="box" aria-hidden="true"></span>Revisa E-E-A-T y los factores de posicionamiento de Google</li><li style="--i:4"><span class="box" aria-hidden="true"></span>Entrega un plan de acción priorizado</li></ol>
+        <a href="https://github.com/guillermo259/localSkills/blob/main/SEO/seo-auditor.md">Leer la skill completa</a>
+      </div>
+      <div class="sheet" id="security" hidden>
+        <h2>GITHUB/security-precommit.md</h2><p>Genera un script de pre-commit que busca problemas de seguridad.</p>
+        <div class="prompt"><code>Revisa GITHUB/security-precommit.md y crea el hook para este proyecto.</code><button type="button" class="btn run" data-run="Recorrer los pasos" data-again="Volver a empezar" disabled>Recorrer los pasos</button></div>
+        <ol class="steps"><li style="--i:0"><span class="box" aria-hidden="true"></span>Busca secretos expuestos</li><li style="--i:1"><span class="box" aria-hidden="true"></span>Detecta archivos sensibles</li><li style="--i:2"><span class="box" aria-hidden="true"></span>Audita dependencias vulnerables</li><li style="--i:3"><span class="box" aria-hidden="true"></span>Señala configuraciones inseguras</li><li style="--i:4"><span class="box" aria-hidden="true"></span>Comprueba que .gitignore cubra los archivos sensibles</li></ol>
+        <a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/security-precommit.md">Leer la skill completa</a>
+      </div>
+      <div class="sheet" id="web" hidden>
+        <h2>auditoria-web/SKILL.md</h2><p>Revisa seguridad, código sin uso y rendimiento en proyectos web.</p>
+        <div class="prompt"><code>Revisa auditoria-web/SKILL.md y audita este proyecto.</code><button type="button" class="btn run" data-run="Recorrer los pasos" data-again="Volver a empezar" disabled>Recorrer los pasos</button></div>
+        <ol class="steps"><li style="--i:0"><span class="box" aria-hidden="true"></span>Identifica la raíz del proyecto y los cambios locales</li><li style="--i:1"><span class="box" aria-hidden="true"></span>Ejecuta el script de inventario</li><li style="--i:2"><span class="box" aria-hidden="true"></span>Contrasta los resultados con los archivos reales</li><li style="--i:3"><span class="box" aria-hidden="true"></span>Los ordena por impacto</li><li style="--i:4"><span class="box" aria-hidden="true"></span>Informa sin modificar la app, salvo que lo pidas</li></ol>
+        <a href="https://github.com/guillermo259/localSkills/blob/main/auditoria-web/SKILL.md">Leer la skill completa</a>
+      </div>
+      <p style="margin-top:var(--s3);font-size:.875rem">Ilustración del orden de trabajo. En esta página no se ejecuta nada.</p>
+    </div>
+    <p role="status" class="sr" data-done="Todos los pasos marcados." data-reset="Pasos desmarcados."></p>
+  </div>
+</div></div>
+<section id="skills"><div class="wrap">
+  <h2 class="h">12 skills, un archivo cada una</h2><p>Cada una se abre en GitHub. Léela antes de pasársela a tu agente.</p>
+  <div class="group"><h3>Git y versiones</h3><ul>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/commit-format.md"><b>GITHUB/commit-format.md</b><span>Mensajes de commit consistentes.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/readme-generator.md"><b>GITHUB/readme-generator.md</b><span>Pregunta por tu proyecto y escribe su README.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/release-version.md"><b>GITHUB/release-version.md</b><span>Los pasos de lanzamiento de la app Taskiando. Adáptalo a la tuya.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/security-precommit.md"><b>GITHUB/security-precommit.md</b><span>Una revisión de seguridad antes de cada commit.</span></a></li>
+  </ul></div>
+  <div class="group"><h3>Auditorías</h3><ul>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/SEO/seo-auditor.md"><b>SEO/seo-auditor.md</b><span>SEO on-page de una landing.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/auditoria-web/SKILL.md"><b>auditoria-web/SKILL.md</b><span>Seguridad, código sin uso y rendimiento de proyectos web.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/auditor-frontend/SKILL.md"><b>auditor-frontend/SKILL.md</b><span>Revisión front-end según las Human Interface Guidelines de Apple.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/design-system-auditor/skill.md"><b>design-system-auditor/skill.md</b><span>Valores fijos y desviaciones de tus tokens de diseño.</span></a></li>
+  </ul></div>
+  <div class="group"><h3>Diseño y arquitectura</h3><ul>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/atomic-design-ui/skill.md"><b>atomic-design-ui/skill.md</b><span>Reorganiza una interfaz con Atomic Design.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/brand-ui-system/skill.md"><b>brand-ui-system/skill.md</b><span>Componentes y tokens para React, Astro y Next.js.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/software-architect/skill.md"><b>software-architect/skill.md</b><span>Estudia un proyecto antes de recomendar una arquitectura.</span></a></li>
+  </ul></div>
+  <div class="group"><h3>Skills nuevas</h3><ul>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/skill-generator/SKILL.md"><b>skill-generator/SKILL.md</b><span>Convierte la conversación actual en una skill reutilizable.</span></a></li>
+  </ul></div>
+</div></section>
+<section><div class="wrap">
+  <h2 class="h">Tres pasos para usarla</h2><p>Necesitas un agente que acepte instrucciones en Markdown, como Kiro, Claude, ChatGPT o Cursor.</p>
+  <ol class="how">
+    <li><h3>Clona el repositorio</h3><p>O descarga solo el archivo que necesites.</p><pre tabindex="0"><code>git clone https://github.com/guillermo259/localSkills.git</code></pre><button type="button" class="btn run" data-copy="git clone https://github.com/guillermo259/localSkills.git" data-ok="Copiado" data-fail="Selecciónalo" hidden>Copiar</button></li>
+    <li><h3>Cópiala en tu proyecto</h3><p>Mantén junta la carpeta de la skill si trae scripts o referencias.</p><pre tabindex="0"><code>cp -r localSkills/auditoria-web tu-proyecto/</code></pre><button type="button" class="btn run" data-copy="cp -r localSkills/auditoria-web tu-proyecto/" data-ok="Copiado" data-fail="Selecciónalo" hidden>Copiar</button></li>
+    <li><h3>Señálasela a tu agente</h3><p>Nombra el archivo y di qué quieres.</p><pre tabindex="0"><code>Revisa SEO/seo-auditor.md y analiza mi landing actual.</code></pre><button type="button" class="btn run" data-copy="Revisa SEO/seo-auditor.md y analiza mi landing actual." data-ok="Copiado" data-fail="Selecciónalo" hidden>Copiar</button></li>
+  </ol>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <a href="/es/">Más proyectos en ./lab</a>
+  <a href="https://ggermo.dev/">De Guillermo Hernández</a>
+  <a href="https://github.com/guillermo259/localSkills/blob/main/LICENSE">Licencia MIT</a>
+  <a href="https://github.com/guillermo259/localSkills">Ver en GitHub</a>
+</div></footer>
+</body>
+</html>
