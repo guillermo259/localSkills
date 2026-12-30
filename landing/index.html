@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>localSkills: step-by-step skills for AI agents</title>
+<meta name="description" content="12 open source Markdown skills that tell an AI agent how to do a task step by step: commits, SEO, security, design and more.">
+<link rel="canonical" href="https://lab.ggermo.dev/localskills/">
+<link rel="alternate" hreflang="en" href="https://lab.ggermo.dev/localskills/">
+<link rel="alternate" hreflang="es" href="https://lab.ggermo.dev/localskills/es/">
+<link rel="alternate" hreflang="x-default" href="https://lab.ggermo.dev/localskills/">
+<meta name="theme-color" content="#2450c8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lab.ggermo.dev/localskills/">
+<meta property="og:title" content="localSkills: step-by-step skills for AI agents">
+<meta property="og:description" content="12 open source Markdown skills that tell an AI agent how to do a task step by step: commits, SEO, security, design and more.">
+<meta property="og:image" content="https://lab.ggermo.dev/localskills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="preload" href="assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"localSkills","description":"12 open source Markdown skills that tell an AI agent how to do a task step by step: commits, SEO, security, design and more.","url":"https://lab.ggermo.dev/localskills/","inLanguage":"en","codeRepository":"https://github.com/guillermo259/localSkills","programmingLanguage":"Markdown","license":"https://opensource.org/license/mit","author":{"@type":"Person","name":"Guillermo Hernández","url":"https://ggermo.dev/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a class="brand" href="./">localSkills</a>
+  <a class="opt" href="#skills">Skills</a>
+  <a href="es/" hreflang="es" lang="es">Español</a>
+  <a href="https://github.com/guillermo259/localSkills">GitHub</a>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="blue"><div class="wrap hero">
+  <h1>Your agent won’t have to guess the steps.</h1>
+  <p class="lead">localSkills is a set of Markdown instructions Guillermo uses every day. Hand one to your AI agent and it follows the whole process. The skills are written in Spanish.</p>
+  <div class="demo" role="group" aria-label="Demo">
+    <div class="picker" role="group" aria-label="Choose a skill">
+      <button type="button" data-skill="commit" aria-pressed="true" disabled>commit-format.md</button>
+      <button type="button" data-skill="seo" aria-pressed="false" disabled>seo-auditor.md</button>
+      <button type="button" data-skill="security" aria-pressed="false" disabled>security-precommit.md</button>
+      <button type="button" data-skill="web" aria-pressed="false" disabled>auditoria-web</button>
+    </div>
+    <div>
+      <div class="sheet" id="commit">
+        <h2>GITHUB/commit-format.md</h2><p>Gives every commit message the same shape.</p>
+        <div class="prompt"><code>Review GITHUB/commit-format.md and write the commit for the current changes.</code><button type="button" class="btn run" data-run="Run the steps" data-again="Start over" disabled>Run the steps</button></div>
+        <ol class="steps"><li style="--i:0"><span class="box" aria-hidden="true"></span>Read the changed files</li><li style="--i:1"><span class="box" aria-hidden="true"></span>Choose the type and scope</li><li style="--i:2"><span class="box" aria-hidden="true"></span>Write a short description in Spanish, 50 characters at most</li><li style="--i:3"><span class="box" aria-hidden="true"></span>Suggest separate commits for unrelated changes</li></ol>
+        <a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/commit-format.md">Read the full skill</a>
+      </div>
+      <div class="sheet" id="seo" hidden>
+        <h2>SEO/seo-auditor.md</h2><p>Audits the on-page SEO of a landing page.</p>
+        <div class="prompt"><code>Review SEO/seo-auditor.md and analyze my landing page.</code><button type="button" class="btn run" data-run="Run the steps" data-again="Start over" disabled>Run the steps</button></div>
+        <ol class="steps"><li style="--i:0"><span class="box" aria-hidden="true"></span>Classify the keywords</li><li style="--i:1"><span class="box" aria-hidden="true"></span>Check the search intent</li><li style="--i:2"><span class="box" aria-hidden="true"></span>List strengths and weaknesses</li><li style="--i:3"><span class="box" aria-hidden="true"></span>Review E-E-A-T and Google ranking factors</li><li style="--i:4"><span class="box" aria-hidden="true"></span>Deliver a prioritized action plan</li></ol>
+        <a href="https://github.com/guillermo259/localSkills/blob/main/SEO/seo-auditor.md">Read the full skill</a>
+      </div>
+      <div class="sheet" id="security" hidden>
+        <h2>GITHUB/security-precommit.md</h2><p>Generates a pre-commit script that looks for security problems.</p>
+        <div class="prompt"><code>Review GITHUB/security-precommit.md and create the hook for this project.</code><button type="button" class="btn run" data-run="Run the steps" data-again="Start over" disabled>Run the steps</button></div>
+        <ol class="steps"><li style="--i:0"><span class="box" aria-hidden="true"></span>Search for exposed secrets</li><li style="--i:1"><span class="box" aria-hidden="true"></span>Look for sensitive files</li><li style="--i:2"><span class="box" aria-hidden="true"></span>Audit vulnerable dependencies</li><li style="--i:3"><span class="box" aria-hidden="true"></span>Flag insecure settings</li><li style="--i:4"><span class="box" aria-hidden="true"></span>Check that .gitignore covers sensitive files</li></ol>
+        <a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/security-precommit.md">Read the full skill</a>
+      </div>
+      <div class="sheet" id="web" hidden>
+        <h2>auditoria-web/SKILL.md</h2><p>Reviews security, unused code and performance in web projects.</p>
+        <div class="prompt"><code>Review auditoria-web/SKILL.md and audit this project.</code><button type="button" class="btn run" data-run="Run the steps" data-again="Start over" disabled>Run the steps</button></div>
+        <ol class="steps"><li style="--i:0"><span class="box" aria-hidden="true"></span>Identify the project root and local changes</li><li style="--i:1"><span class="box" aria-hidden="true"></span>Run the inventory script</li><li style="--i:2"><span class="box" aria-hidden="true"></span>Check the findings against the real files</li><li style="--i:3"><span class="box" aria-hidden="true"></span>Order them by impact</li><li style="--i:4"><span class="box" aria-hidden="true"></span>Report without changing the app unless you ask</li></ol>
+        <a href="https://github.com/guillermo259/localSkills/blob/main/auditoria-web/SKILL.md">Read the full skill</a>
+      </div>
+      <p style="margin-top:var(--s3);font-size:.875rem">Illustration of the order of work. Nothing runs on this page.</p>
+    </div>
+    <p role="status" class="sr" data-done="All steps checked." data-reset="Steps cleared."></p>
+  </div>
+</div></div>
+<section id="skills"><div class="wrap">
+  <h2 class="h">12 skills, one file each</h2><p>Each one opens on GitHub. Read it before you hand it to your agent.</p>
+  <div class="group"><h3>Git and releases</h3><ul>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/commit-format.md"><b>GITHUB/commit-format.md</b><span>Consistent commit messages.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/readme-generator.md"><b>GITHUB/readme-generator.md</b><span>Asks about your project, then writes its README.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/release-version.md"><b>GITHUB/release-version.md</b><span>The release steps of the Taskiando app. Adapt it to yours.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/GITHUB/security-precommit.md"><b>GITHUB/security-precommit.md</b><span>A security check before each commit.</span></a></li>
+  </ul></div>
+  <div class="group"><h3>Audits</h3><ul>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/SEO/seo-auditor.md"><b>SEO/seo-auditor.md</b><span>On-page SEO of a landing page.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/auditoria-web/SKILL.md"><b>auditoria-web/SKILL.md</b><span>Security, unused code and performance of web projects.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/auditor-frontend/SKILL.md"><b>auditor-frontend/SKILL.md</b><span>Front-end review against Apple’s Human Interface Guidelines.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/design-system-auditor/skill.md"><b>design-system-auditor/skill.md</b><span>Hardcoded values and drift from your design tokens.</span></a></li>
+  </ul></div>
+  <div class="group"><h3>Design and architecture</h3><ul>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/atomic-design-ui/skill.md"><b>atomic-design-ui/skill.md</b><span>Reorganizes a UI with Atomic Design.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/brand-ui-system/skill.md"><b>brand-ui-system/skill.md</b><span>Components and tokens for React, Astro and Next.js.</span></a></li>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/software-architect/skill.md"><b>software-architect/skill.md</b><span>Studies a project before recommending an architecture.</span></a></li>
+  </ul></div>
+  <div class="group"><h3>New skills</h3><ul>
+    <li><a href="https://github.com/guillermo259/localSkills/blob/main/skill-generator/SKILL.md"><b>skill-generator/SKILL.md</b><span>Turns the current conversation into a reusable skill.</span></a></li>
+  </ul></div>
+</div></section>
+<section><div class="wrap">
+  <h2 class="h">Three steps to use one</h2><p>You need an agent that accepts Markdown instructions, such as Kiro, Claude, ChatGPT or Cursor.</p>
+  <ol class="how">
+    <li><h3>Clone the repository</h3><p>Or download only the file you need.</p><pre tabindex="0"><code>git clone https://github.com/guillermo259/localSkills.git</code></pre><button type="button" class="btn run" data-copy="git clone https://github.com/guillermo259/localSkills.git" data-ok="Copied" data-fail="Select it" hidden>Copy</button></li>
+    <li><h3>Copy it into your project</h3><p>Keep the folder of the skill together if it has scripts or references.</p><pre tabindex="0"><code>cp -r localSkills/auditoria-web your-project/</code></pre><button type="button" class="btn run" data-copy="cp -r localSkills/auditoria-web your-project/" data-ok="Copied" data-fail="Select it" hidden>Copy</button></li>
+    <li><h3>Point your agent to it</h3><p>Name the file and say what you want.</p><pre tabindex="0"><code>Review SEO/seo-auditor.md and analyze my landing page.</code></pre><button type="button" class="btn run" data-copy="Review SEO/seo-auditor.md and analyze my landing page." data-ok="Copied" data-fail="Select it" hidden>Copy</button></li>
+  </ol>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <a href="/">More projects at ./lab</a>
+  <a href="https://ggermo.dev/">By Guillermo Hernández</a>
+  <a href="https://github.com/guillermo259/localSkills/blob/main/LICENSE">MIT license</a>
+  <a href="https://github.com/guillermo259/localSkills">View on GitHub</a>
+</div></footer>
+</body>
+</html>
